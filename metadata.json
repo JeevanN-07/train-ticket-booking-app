@@ -1,0 +1,7 @@
+{
+  "name": "RailJet - Train Booking Pro",
+  "description": "A high-performance train ticket booking application featuring a modern Material Design 3 interface, real-time availability simulations, and seamless booking flows.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
